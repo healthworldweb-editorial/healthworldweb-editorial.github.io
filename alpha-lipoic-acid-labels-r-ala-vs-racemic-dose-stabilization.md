@@ -34,7 +34,7 @@ ALA can lower blood sugar, so stacking it with diabetes medication can push gluc
 2. Milligrams per capsule and capsules per serving, in plain numbers.
 3. Stabilization named for R-ALA products, plus third-party testing.
 4. Interaction warnings that mention diabetes medication.
-5. Price per gram compared with the free [cost per serving calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/), and full ingredient accounting as in [proprietary blends](https://hwweditorialteam.mataroa.blog/blog/proprietary-blends-on-supplement-labels-how-to-judge-a-number-that-is-not-printed/). Compare like forms only: if one bottle is 60 racemic capsules at 300 mg for $18 and another is 60 stabilized R-ALA capsules at 150 mg for $24, that is $1.00 versus $2.67 per gram, and the fair question is whether the stabilized form justifies 2.7 times the price, not which bottle costs less.
+5. Price per gram compared with the free [cost per serving calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/), and full ingredient accounting as in [proprietary blends](https://hwweditorialteam.mataroa.blog/blog/proprietary-blends-on-supplement-labels-how-to-judge-a-number-that-is-not-printed/).
 
 ## Who should ask first
 
