@@ -4,7 +4,7 @@ title: "Alpha-lipoic acid labels: R-ALA vs racemic, dose ranges and stabilizatio
 
 # Alpha-lipoic acid labels: R-ALA vs racemic, dose ranges and stabilization
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Alpha-lipoic acid, or ALA, is sold for antioxidant support and for blood sugar and nerve health, and its label questions are about form and evidence: natural R-ALA versus the cheaper synthetic mix, and what the human trials actually show.
 
@@ -42,4 +42,4 @@ People on diabetes medication or thyroid medication, and anyone in active cancer
 
 ## Related
 
-[Glutathione labels](https://hwweditorialteam.mataroa.blog/blog/glutathione-labels-reduced-form-liposomal-claims-and-what-studies-show/), [electrolyte powder labels](https://healthworldweb-editorial.github.io/electrolyte-powder-labels-sodium-potassium-magnesium.html), [Healthy Supplements US](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Glutathione labels](https://hwweditorialteam.mataroa.blog/blog/glutathione-labels-reduced-form-liposomal-claims-and-what-studies-show/), [electrolyte powder labels](https://healthworldweb-editorial.github.io/electrolyte-powder-labels-sodium-potassium-magnesium.html), Healthy Supplements US and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
