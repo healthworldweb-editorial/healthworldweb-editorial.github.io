@@ -4,7 +4,7 @@ title: "Hyaluronic acid supplements: what the label can tell you"
 
 # Hyaluronic acid supplements: what the label can tell you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Hyaluronic acid, often shortened to HA, is sold in capsules for skin and joints. Labels vary in what they say about the molecule, and that affects what the claims are worth.
 
@@ -38,4 +38,4 @@ If you are pregnant or nursing, take blood thinners, or have a medical condition
 
 ## Related
 
-[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

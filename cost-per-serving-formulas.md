@@ -4,7 +4,7 @@ title: "Cost per serving formulas for Google Sheets and Excel"
 
 # Cost per serving formulas for Google Sheets and Excel
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site [healthysupplements.us](https://www.healthysupplements.us/). No affiliate links. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site healthysupplements.us. No affiliate links. General information, not medical advice.*
 
 Put one product per row. Suggested columns:
 
@@ -26,4 +26,4 @@ H2 (cost per mg):          =G2/E2
 
 Sort by column H to rank products by cost per milligram, and keep column E on the same basis for every row: elemental amount for minerals, the stated compound for others. If you take half a serving, change D to half of the label serving.
 
-For a no-spreadsheet version, use our free [cost per serving calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/). For how to read each column's source on the label, see the [label guide](https://www.healthysupplements.us/how-to-read-a-supplement-label-directions-storage/). Related references: [serving-size traps](https://healthworldweb-editorial.github.io/serving-size-traps.html) and the [certificate of analysis guide](https://www.healthworldweb.com/supplement-certificate-of-analysis-guide/).
+For a no-spreadsheet version, use our free [cost per serving calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/). For how to read each column's source on the label, see the label guide. Related references: [serving-size traps](https://healthworldweb-editorial.github.io/serving-size-traps.html) and the [certificate of analysis guide](https://www.healthworldweb.com/supplement-certificate-of-analysis-guide/).

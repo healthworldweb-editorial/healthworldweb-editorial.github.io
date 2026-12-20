@@ -4,7 +4,7 @@ title: "Expiration and best-by dates on supplements"
 
 # Expiration and best-by dates on supplements
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Supplement labels often carry a date, yet US rules do not require one. When it is there, it is the brand's own estimate of how long the product keeps its labeled strength under normal storage. Here is how to use it.
 
@@ -31,7 +31,7 @@ A "best by" or "use by" date is not a safety cutoff in the way it is for a peris
 
 ## Ingredients that need extra care
 
-Some actives are known to degrade faster, including NAD precursors. Our pages on [NMN vs NR](https://www.healthworldweb.com/nmn-vs-nr/), [NMN benefits](https://www.healthworldweb.com/nmn-benefits/) and [spermidine side effects](https://www.healthworldweb.com/spermidine-side-effects/) mention storage notes where they matter. For label basics see the [Healthy Supplements US guide](https://www.healthysupplements.us/), and for everything else the [Health World Web home page](https://www.healthworldweb.com/).
+Some actives are known to degrade faster, including NAD precursors. Our pages on [NMN vs NR](https://www.healthworldweb.com/nmn-vs-nr/), [NMN benefits](https://www.healthworldweb.com/nmn-benefits/) and [spermidine side effects](https://www.healthworldweb.com/spermidine-side-effects/) mention storage notes where they matter. For label basics see the Healthy Supplements US guide, and for everything else the [Health World Web home page](https://www.healthworldweb.com/).
 
 ## When to discard
 

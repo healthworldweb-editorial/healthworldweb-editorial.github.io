@@ -4,7 +4,7 @@ title: "5-HTP supplements: what the label can tell you"
 
 # 5-HTP supplements: what the label can tell you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 5-HTP, short for 5-hydroxytryptophan, is sold for mood and sleep because the body uses it to make serotonin. It is also a supplement where dose and combinations matter more than usual, so the label deserves a close read.
 
@@ -38,4 +38,4 @@ Recent reading: [does nicotinamide riboside give you energy](https://www.healthw
 
 ## Related
 
-[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

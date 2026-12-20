@@ -4,7 +4,7 @@ title: "Supplement label glossary: serving size, amount per serving, %DV and COA
 
 # Supplement label glossary
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site [healthysupplements.us](https://www.healthysupplements.us/). This page has no affiliate links and sells nothing. It is general information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site healthysupplements.us. This page has no affiliate links and sells nothing. It is general information, not medical advice.*
 
 A supplement label is a small table with a few terms that people often misread. This glossary explains them in plain language, with a pointer to a worked example for each. Corrections are welcome.
 
@@ -39,6 +39,6 @@ A certificate of analysis (COA) is a lab report for one batch. It is only useful
 3. Compute cost per serving, not cost per bottle. A free browser calculator that stores nothing: [supplement cost per serving calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/).
 4. Check the batch certificate if the brand publishes one.
 
-More on reading the panels, directions and storage lines: [how to read a supplement label](https://www.healthysupplements.us/how-to-read-a-supplement-label-directions-storage/). Side-by-side label data with a source link for each row: [collagen label audit](https://hwweditorial.wordpress.com/2026/12/02/collagen-label-audit-what-7-collagen-product-labels-actually-state/) and [NMN, NR and spermidine label audit](https://hwweditorial.wordpress.com/2026/12/02/supplement-label-audit-what-12-nmn-nr-and-spermidine-labels-actually-state/).
+More on reading the panels, directions and storage lines: how to read a supplement label. Side-by-side label data with a source link for each row: [collagen label audit](https://hwweditorial.wordpress.com/2026/12/02/collagen-label-audit-what-7-collagen-product-labels-actually-state/) and [NMN, NR and spermidine label audit](https://hwweditorial.wordpress.com/2026/12/02/supplement-label-audit-what-12-nmn-nr-and-spermidine-labels-actually-state/).
 
 *Last updated December 2, 2026.*

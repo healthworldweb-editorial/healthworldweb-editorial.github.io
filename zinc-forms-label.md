@@ -4,7 +4,7 @@ title: "Zinc labels: forms, elemental amounts and the upper limit"
 
 # Zinc labels: forms, elemental amounts and the upper limit
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Zinc is in multivitamins, cold lozenges and single-ingredient capsules, and the label amounts are easy to misread. This page covers what to check.
 
@@ -38,6 +38,6 @@ Intake tends to be lower in people who eat little meat or shellfish, and phytate
 
 ## Related
 
-[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), the [vitamin D and K2 label guide](https://healthworldweb-editorial.github.io/vitamin-d-k2-labels.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), the [vitamin D and K2 label guide](https://healthworldweb-editorial.github.io/vitamin-d-k2-labels.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
 
 Taking zinc with food reduces nausea for many people. If symptoms continue, stop and ask a clinician.

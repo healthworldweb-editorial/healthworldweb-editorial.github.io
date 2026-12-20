@@ -4,7 +4,7 @@ title: "Multivitamin labels: forms, doses and what to skip"
 
 # Multivitamin labels: forms, doses and what to skip
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 A multivitamin looks simple, yet two products with the same price can differ a lot in what they deliver. This page covers the points that change the result, so you can compare bottles in a few minutes.
 
@@ -41,4 +41,4 @@ Look for a certificate of analysis or a named certification program, and check t
 5. Lot testing and date.
 6. A talk with a pharmacist if you take medicine, especially blood thinners, which interact with vitamin K.
 
-More label basics are in the [Healthy Supplements US guide](https://www.healthysupplements.us/) and on the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+More label basics are in the Healthy Supplements US guide and on the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

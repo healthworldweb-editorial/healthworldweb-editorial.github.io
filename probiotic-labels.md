@@ -4,7 +4,7 @@ title: "Probiotic labels: CFU, strains and shelf life"
 
 # Probiotic labels: CFU, strains and shelf life
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Probiotic labels use units and names that are easy to misread. This page covers the points that change what you actually get.
 
@@ -43,6 +43,6 @@ People who are immunocompromised, critically ill, or have a central line should 
 
 ## Related
 
-[Caffeine labels](https://healthworldweb-editorial.github.io/caffeine-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Caffeine labels](https://healthworldweb-editorial.github.io/caffeine-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
 
 Our review pages read the label first and note when a claim has no study behind it, which is the same method used here.

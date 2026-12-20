@@ -4,7 +4,7 @@ title: "Caffeine on supplement labels: reading the real dose"
 
 # Caffeine on supplement labels: reading the real dose
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. The GenuinePurity link below is an affiliate link, so we may earn a commission at no extra cost to you. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. The GenuinePurity link below is an affiliate link, so we may earn a commission at no extra cost to you. General information, not medical advice.*
 
 Caffeine is in pre-workouts, fat burners, energy powders and some "focus" blends. The label does not always make the dose obvious, and the total adds up fast.
 
@@ -39,6 +39,6 @@ Pick a daily ceiling you are comfortable with, write down the caffeine in each p
 
 ## Related
 
-[Zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), [magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), [magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
 
 Powdered caffeine is dangerous in large amounts, so do not measure it by eye.

@@ -4,7 +4,7 @@ title: "Black seed oil supplements: what the label can tell you"
 
 # Black seed oil supplements: what the label can tell you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Black seed oil, from Nigella sativa seeds, is sold in bottles and softgels for general wellness, skin and airways. The labels range from careful to vague, and the details that matter are the seed species, the pressing method and the thymoquinone content if it is given.
 
@@ -42,4 +42,4 @@ Recent reading: the [Dentitox review](https://www.healthworldweb.com/dentitox-re
 
 ## Related
 
-[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

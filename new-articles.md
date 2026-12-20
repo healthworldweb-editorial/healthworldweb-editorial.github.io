@@ -15,4 +15,4 @@ Health World Web editorial here. New and updated guides from the last day:
 - [Collagen cream vs retinol](https://www.healthworldweb.com/collagen-cream-vs-retinol/)
 - [Nicotinamide riboside vs nmn](https://www.healthworldweb.com/nicotinamide-riboside-vs-nmn/)
 
-For label-reading basics, see the [Healthy Supplements US label guide](https://www.healthysupplements.us/).
+For label-reading basics, see the Healthy Supplements US label guide.

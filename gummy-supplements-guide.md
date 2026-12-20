@@ -4,7 +4,7 @@ title: "Gummy supplements: reading the sugar, the serving and the dose"
 
 # Gummy supplements: reading the sugar, the serving and the dose
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Gummies are the easiest supplement to take and the hardest to judge. The format has real trade-offs, and the label has more to check than a capsule does.
 
@@ -37,6 +37,6 @@ A bottle of 60 gummies at two per serving gives 30 servings, not 60. Compare bra
 5. Date and lot number.
 6. Storage: keep them cool and dry, away from the car dashboard.
 
-For general label reading see the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Keep them out of reach of children, who may mistake them for candy.
+For general label reading see the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Keep them out of reach of children, who may mistake them for candy.
 
 Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

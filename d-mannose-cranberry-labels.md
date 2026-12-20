@@ -4,7 +4,7 @@ title: "D-mannose and cranberry supplements: what the label can tell you"
 
 # D-mannose and cranberry supplements: what the label can tell you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 D-mannose and cranberry are the two big names in urinary tract supplements. They are often sold together, and the label tells you whether you are getting studied amounts or a sprinkle of each.
 
@@ -42,4 +42,4 @@ Recent reading: [should I take spermidine](https://www.healthworldweb.com/should
 
 ## Related
 
-[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

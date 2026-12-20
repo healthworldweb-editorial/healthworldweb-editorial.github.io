@@ -4,7 +4,7 @@ title: "Magnesium glycinate, citrate and oxide: what the label tells you"
 
 # Magnesium glycinate, citrate and oxide: what the label tells you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Magnesium is sold in a dozen forms, and the number on the front can mislead. This page explains what to look for before you compare bottles.
 
@@ -40,4 +40,4 @@ Magnesium taken with food is usually easier on the stomach, and splitting the do
 
 ## Related
 
-[Multivitamin label guide](https://healthworldweb-editorial.github.io/multivitamin-label-guide.html), the [vitamin D and K2 label guide](https://healthworldweb-editorial.github.io/vitamin-d-k2-labels.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Multivitamin label guide](https://healthworldweb-editorial.github.io/multivitamin-label-guide.html), the [vitamin D and K2 label guide](https://healthworldweb-editorial.github.io/vitamin-d-k2-labels.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

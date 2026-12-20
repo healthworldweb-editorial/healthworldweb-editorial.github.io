@@ -4,7 +4,7 @@ title: "Third-party testing seals on supplement labels: what they cover"
 
 # Third-party testing seals on supplement labels: what they cover
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Many supplement labels carry a seal or a line such as "third-party tested". The words sound reassuring, but they cover very different things. This page explains what to look for and what to ask.
 
@@ -30,7 +30,7 @@ A seal speaks about what is in the bottle. It does not say the product works, th
 
 ## Related pages
 
-The label basics are in the [Healthy Supplements US label guide](https://www.healthysupplements.us/) and our [Health World Web glossary](https://www.healthworldweb.com/). Recently updated pages on the main site:
+The label basics are in the Healthy Supplements US label guide and our [Health World Web glossary](https://www.healthworldweb.com/). Recently updated pages on the main site:
 
 - [is nmn worth it](https://www.healthworldweb.com/is-nmn-worth-it/)
 - [spermidine safety](https://www.healthworldweb.com/spermidine-safety/)

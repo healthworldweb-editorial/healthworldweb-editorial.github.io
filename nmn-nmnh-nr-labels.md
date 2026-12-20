@@ -4,7 +4,7 @@ title: "NMN, NMNH and NR: which NAD precursor label says what"
 
 # NMN, NMNH and NR: which NAD precursor label says what
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. The GenuinePurity link below is an affiliate link, so we may earn a commission at no extra cost to you. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. The GenuinePurity link below is an affiliate link, so we may earn a commission at no extra cost to you. General information, not medical advice.*
 
 Three similar names, three different molecules. Product pages often blur them, so the label has to do the work. Here is how to tell what you are buying.
 
@@ -40,6 +40,6 @@ NAD precursors can degrade with heat and moisture, so check the date and store t
 
 If you take prescription medicine, have a medical condition or are pregnant, ask a clinician or pharmacist before starting an NAD precursor. Study results in small groups do not predict individual results.
 
-More label basics are in the [Healthy Supplements US guide](https://www.healthysupplements.us/) and on the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+More label basics are in the Healthy Supplements US guide and on the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
 
 We may earn a commission from the affiliate link on this page at no extra cost to you.

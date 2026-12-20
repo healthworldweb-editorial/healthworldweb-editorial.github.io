@@ -4,7 +4,7 @@ title: "Supplement certificate of analysis checklist"
 
 # Supplement certificate of analysis checklist
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site [healthysupplements.us](https://www.healthysupplements.us/). No affiliate links. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/) and the sister site healthysupplements.us. No affiliate links. General information, not medical advice.*
 
 A certificate of analysis (COA) is a lab report for one batch of a product. Use this checklist when a brand publishes one.
 
@@ -18,4 +18,4 @@ A certificate of analysis (COA) is a lab report for one batch of a product. Use 
 
 A missing item does not mean the product is bad. It means the report cannot confirm what is in your bottle. The long version, with an explanation of each check, is here: [how to read a supplement certificate of analysis](https://www.healthworldweb.com/supplement-certificate-of-analysis-guide/).
 
-Related: compare two products by cost per serving with our free [calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/), and read the label panel with the [label guide](https://www.healthysupplements.us/how-to-read-a-supplement-label-directions-storage/).
+Related: compare two products by cost per serving with our free [calculator](https://www.healthworldweb.com/supplement-cost-per-serving-calculator/), and read the label panel with the label guide.

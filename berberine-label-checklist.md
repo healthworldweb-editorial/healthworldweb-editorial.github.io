@@ -4,7 +4,7 @@ title: "Berberine supplements: label points to check before buying"
 
 # Berberine supplements: label points to check before buying
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Berberine is a plant alkaloid sold in capsules, often at 500 mg per capsule. Because it affects several drug-metabolizing pathways, the label and the dose deserve more attention than for a simple vitamin. Our full write-up is the [berberine supplement review](https://www.healthworldweb.com/berberine-supplement-review/). This page is the short buyer's checklist.
 
@@ -36,4 +36,4 @@ Plant extracts vary by lot. Look for a lot-specific certificate of analysis show
 4. Third-party certificate for your lot.
 5. A talk with a clinician if you take medicine.
 
-For basic label reading see the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+For basic label reading see the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

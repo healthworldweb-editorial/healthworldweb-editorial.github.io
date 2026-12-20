@@ -4,7 +4,7 @@ title: "Vitamin D and K2 labels: units, forms and pairing claims"
 
 # Vitamin D and K2 labels: units, forms and pairing claims
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Vitamin D and vitamin K2 are often sold together, and the labels use units and forms that make comparison hard. This page explains what to check.
 
@@ -40,4 +40,4 @@ Check capsules per serving and servings per bottle. Use the free [cost per servi
 4. Lot test and date.
 5. A pharmacist check if you take medicine.
 
-More basics are in the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+More basics are in the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
