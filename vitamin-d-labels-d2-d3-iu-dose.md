@@ -4,7 +4,7 @@ title: "Vitamin D labels: D2 vs D3, IU and what the dose means"
 
 # Vitamin D labels: D2 vs D3, IU and what the dose means
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Vitamin D looks like the simplest label on the shelf, but two details decide what you are actually buying: which form is in the capsule, and whether the dose is stated in international units or micrograms.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [when to take nicotinamide riboside](https://
 
 ## Related
 
-[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), [zinc forms](https://healthworldweb-editorial.github.io/zinc-forms-label.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

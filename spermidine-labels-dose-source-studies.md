@@ -4,7 +4,7 @@ title: "Spermidine supplement labels: dose per capsule, source and what studies 
 
 # Spermidine supplement labels: dose per capsule, source and what studies used
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Spermidine is sold for autophagy and healthy aging, and it has one of the trickiest labels in the longevity aisle: the doses in food and in human studies are small single-digit milligrams, while labels shout hundreds of milligrams of wheat germ extract. The extract weight and the spermidine content are different numbers.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [should I take spermidine](https://www.health
 
 ## Related
 
-[Collagen supplement labels](https://healthworldweb-editorial.github.io/collagen-supplement-labels-types-hydrolyzed-dose.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Collagen supplement labels](https://healthworldweb-editorial.github.io/collagen-supplement-labels-types-hydrolyzed-dose.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

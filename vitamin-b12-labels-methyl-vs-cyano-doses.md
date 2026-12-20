@@ -4,7 +4,7 @@ title: "Vitamin B12 labels: methylcobalamin vs cyanocobalamin, doses and who nee
 
 # Vitamin B12 labels: methylcobalamin vs cyanocobalamin, doses and who needs it
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 B12 is the deficiency that hides in plain sight, especially for vegans and older adults, and its labels raise two simple questions: which form is in the bottle, and why the doses look so enormous.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [foods with nicotinamide riboside](https://ww
 
 ## Related
 
-[Multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

@@ -4,7 +4,7 @@ title: "Collagen supplement labels: types, hydrolyzed peptides and dose"
 
 # Collagen supplement labels: types, hydrolyzed peptides and dose
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Collagen powders and capsules promise skin, joint and hair benefits, and the label tells you quickly whether the product resembles anything studied. Three details carry most of the weight: the type of collagen, whether it is hydrolyzed, and the grams per serving.
 
@@ -46,4 +46,4 @@ Recent reading from our main site: [best collagen supplements](https://www.healt
 
 ## Related
 
-[Fish oil labels](https://healthworldweb-editorial.github.io/fish-oil-labels-epa-dha-amounts.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Fish oil labels](https://healthworldweb-editorial.github.io/fish-oil-labels-epa-dha-amounts.html), [vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

@@ -4,7 +4,7 @@ title: "Multivitamin labels: what the daily value percentages actually tell you"
 
 # Multivitamin labels: what the daily value percentages actually tell you
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 A multivitamin label looks transparent: every nutrient, an amount, a percentage. In practice the percentages hide the two things that matter most, the form of each nutrient and whether the dose is meaningful or decorative.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [how long collagen takes to work](https://www
 
 ## Related
 
-[Vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), [fish oil labels](https://healthworldweb-editorial.github.io/fish-oil-labels-epa-dha-amounts.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Vitamin D labels](https://healthworldweb-editorial.github.io/vitamin-d-labels-d2-d3-iu-dose.html), [fish oil labels](https://healthworldweb-editorial.github.io/fish-oil-labels-epa-dha-amounts.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

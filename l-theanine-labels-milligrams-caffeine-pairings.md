@@ -4,7 +4,7 @@ title: "L-theanine labels: milligrams, caffeine pairings and timing"
 
 # L-theanine labels: milligrams, caffeine pairings and timing
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 L-theanine is the amino acid in tea that takes the edge off caffeine, and it has one of the cleanest labels in the calm-focus category: the studied doses are modest, the form is single, and the main judgment is whether the milligrams match the research.
 
@@ -46,4 +46,4 @@ Recent reading from our main site: [how long collagen takes to work](https://www
 
 ## Related
 
-[Creatine labels](https://healthworldweb-editorial.github.io/creatine-labels-monohydrate-grams-per-serving.html), [multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Creatine labels](https://healthworldweb-editorial.github.io/creatine-labels-monohydrate-grams-per-serving.html), [multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

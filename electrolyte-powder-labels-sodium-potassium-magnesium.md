@@ -4,7 +4,7 @@ title: "Electrolyte powder labels: sodium, potassium, magnesium and the sugar qu
 
 # Electrolyte powder labels: sodium, potassium, magnesium and the sugar question
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Electrolyte powders went from hospital rehydration to a daily lifestyle drink, and the label tells you quickly which one a product really is. The meaningful numbers are sodium, potassium and magnesium per serving, plus how much sugar carries them.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [NMN for men](https://www.healthworldweb.com/
 
 ## Related
 
-[Creatine labels](https://healthworldweb-editorial.github.io/creatine-labels-monohydrate-grams-per-serving.html), [multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Creatine labels](https://healthworldweb-editorial.github.io/creatine-labels-monohydrate-grams-per-serving.html), [multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

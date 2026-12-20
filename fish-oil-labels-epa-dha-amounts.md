@@ -4,7 +4,7 @@ title: "Fish oil labels: EPA and DHA amounts versus total fish oil"
 
 # Fish oil labels: EPA and DHA amounts versus total fish oil
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Fish oil is the classic example of a label where the biggest number is not the number that matters. The front of the bottle says 1000 or 1200 mg of fish oil; the studies dosed the omega-3s inside it, EPA and DHA, and those can be a small fraction of the total.
 
@@ -42,4 +42,4 @@ Recent reading from our main site: [collagen cream side effects](https://www.hea
 
 ## Related
 
-[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), [probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Magnesium forms](https://healthworldweb-editorial.github.io/magnesium-forms-label.html), [probiotic labels](https://healthworldweb-editorial.github.io/probiotic-labels.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).

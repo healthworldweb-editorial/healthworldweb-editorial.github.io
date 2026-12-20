@@ -4,7 +4,7 @@ title: "Creatine labels: monohydrate vs other forms, and grams per serving"
 
 # Creatine labels: monohydrate vs other forms, and grams per serving
 
-*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site [healthysupplements.us](https://www.healthysupplements.us/) and [miaxxx.us](https://miaxxx.us/), a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
+*Disclosure: written by the Health World Web editorial team, who publish [healthworldweb.com](https://www.healthworldweb.com/), the sister site healthysupplements.us and miaxxx.us, a men's health site that carries affiliate links. No affiliate links on this page. General information, not medical advice.*
 
 Creatine is one of the most studied sports supplements, and also one of the simplest labels to judge: the researched form is cheap, the dose is known, and every fancy variant has to prove itself against plain monohydrate.
 
@@ -46,4 +46,4 @@ Recent reading from our main site: [NMN vs NAD](https://www.healthworldweb.com/n
 
 ## Related
 
-[Multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), [collagen labels](https://healthworldweb-editorial.github.io/collagen-supplement-labels-types-hydrolyzed-dose.html), the [Healthy Supplements US guide](https://www.healthysupplements.us/) and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
+[Multivitamin labels](https://healthworldweb-editorial.github.io/multivitamin-labels-daily-value-percentages.html), [collagen labels](https://healthworldweb-editorial.github.io/collagen-supplement-labels-types-hydrolyzed-dose.html), the Healthy Supplements US guide and the [Health World Web home page](https://www.healthworldweb.com/). Back to the [start here page](https://healthworldweb-editorial.github.io/start-here.html).
